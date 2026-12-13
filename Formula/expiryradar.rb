@@ -8,13 +8,13 @@ class Expiryradar < Formula
   on_macos do
     on_arm do
       url "https://registry.npmjs.org/expiryradar/-/expiryradar-0.2.1.tgz"
-      sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      sha256 "f00181d9929cfa9f703b4ea438e65c91bdd7c9ddde695c5aa088100f809403fc"
       depends_on "node"
     end
     # No Intel Mac binary.
     on_intel do
       url "https://registry.npmjs.org/expiryradar/-/expiryradar-0.2.1.tgz"
-      sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      sha256 "f00181d9929cfa9f703b4ea438e65c91bdd7c9ddde695c5aa088100f809403fc"
       depends_on "node"
     end
   end
