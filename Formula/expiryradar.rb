@@ -2,30 +2,30 @@
 class Expiryradar < Formula
   desc "What expires in your AWS account, and when"
   homepage "https://github.com/iscaledev/expiryradar"
-  version "0.2.2"
+  version "0.2.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/iscaledev/expiryradar/releases/download/v0.2.2/expiryradar-darwin-arm64"
-      sha256 "7d828fabadecb2fdebc115091b0be1076c17f1690cfb2719a20f428a5cf85b3a"
+      url "https://registry.npmjs.org/expiryradar/-/expiryradar-0.2.3.tgz"
+      sha256 "dbb76fe16940bdca8f7647973deedf41becd046fd89e891d4be9da2becb52f04"
+      depends_on "node"
     end
-    # No Intel Mac binary.
     on_intel do
-      url "https://registry.npmjs.org/expiryradar/-/expiryradar-0.2.2.tgz"
-      sha256 "f9f1226f9b1d0de30587280c430494f5fdf1c9d8ad7c3b86895bedb2086ec757"
+      url "https://registry.npmjs.org/expiryradar/-/expiryradar-0.2.3.tgz"
+      sha256 "dbb76fe16940bdca8f7647973deedf41becd046fd89e891d4be9da2becb52f04"
       depends_on "node"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iscaledev/expiryradar/releases/download/v0.2.2/expiryradar-linux-arm64"
-      sha256 "d80ebac04b434b569235df5e4d04a83b5ecf01d0d1b55bf495b8dd90f46a40ab"
+      url "https://github.com/iscaledev/expiryradar/releases/download/v0.2.3/expiryradar-linux-arm64"
+      sha256 "cea342635125224cc9d6f9b485a1aa00bd9631770edca2239221b451eb78a07f"
     end
     on_intel do
-      url "https://github.com/iscaledev/expiryradar/releases/download/v0.2.2/expiryradar-linux-x64"
-      sha256 "f9f437bff6b36783ab3ca69f2ca6b80a4880c2c678222a9ed35f6159e2f7181d"
+      url "https://github.com/iscaledev/expiryradar/releases/download/v0.2.3/expiryradar-linux-x64"
+      sha256 "2e2efb54258941331bf25689b6566374d026f5a13daa40be6a616793e0432deb"
     end
   end
 
